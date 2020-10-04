@@ -1,8 +1,6 @@
-## Screenshots (TODO)
-
 ## Configuration
 
-Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig):
+Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin LSP:
 
 ```lua
   -- Only want to do this config when Uivonim is in use, so do a check for that.
@@ -26,3 +24,23 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig):
     -- Etc.
   end
 ```
+
+Then you can use the GUI features via commands such as `:lua vim.lsp.buf.code_action()` or `:lua vim.lsp.buf.hover()`.
+
+## Screenshots
+
+### Signature Help
+
+![signature help](https://github.com/smolck/uivonim/blob/master/screenshots/signature_help.png)
+
+### Code actions
+
+![code actions](https://github.com/smolck/uivonim/blob/master/screenshots/code_action.png)
+
+### Hover
+
+![hover](https://github.com/smolck/uivonim/blob/master/screenshots/hover.png)
+
+### References
+
+![references](https://github.com/smolck/uivonim/blob/master/screenshots/references.png)
