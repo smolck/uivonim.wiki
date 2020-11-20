@@ -10,6 +10,8 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin
 
     nvim_lsp.texlab.setup {
       -- Pass in the callbacks to override the defaults with Uivonim's.
+      -- NOTE: On latest master of Neovim, this line should be the following:
+      -- handlers = lsp_callbacks;
       callbacks = lsp_callbacks;
 
       -- Can still use other options, like this on_attach function
