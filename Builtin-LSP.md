@@ -1,6 +1,6 @@
 ## Configuration
 
-Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin LSP:
+Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin LSP (requires neovim built from the latest master):
 
 ```lua
   -- Only want to do this config when Uivonim is in use, so do a check for that.
@@ -10,10 +10,8 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin
 
     nvim_lsp.texlab.setup {
       -- Pass in the callbacks to override the defaults with Uivonim's.
-      -- NOTE: On latest master of Neovim, this line should be the following:
-      -- handlers = lsp_callbacks;
-      callbacks = lsp_callbacks;
-
+      handlers = lsp_callbacks;
+      
       -- Can still use other options, like this on_attach function
       -- from nvim-lua/completion-nvim (recommended).
       on_attach = require('completion').on_attach
@@ -27,7 +25,7 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin
   end
 ```
 
-Then you can use the GUI features via commands such as `:lua vim.lsp.buf.code_action()` or `:lua vim.lsp.buf.hover()`.
+Commands such as `:lua vim.lsp.buf.code_action()`, `:lua vim.lsp.buf.hover()`, or `:lua vim.lsp.buf.references()` then use Uivonim GUI elements rather than neovim floats or quickfix lists.
 
 ## Screenshots
 
