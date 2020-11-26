@@ -6,7 +6,7 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin
   -- Only want to do this config when Uivonim is in use, so do a check for that.
   if vim.g.uivonim == 1 then
     -- Get the override callbacks.
-    local lsp_callbacks = require'uivonim/lsp'.callbacks
+    local lsp_callbacks = require'uivonim.lsp'.callbacks
 
     nvim_lsp.texlab.setup {
       -- Pass in the callbacks to override the defaults with Uivonim's.
