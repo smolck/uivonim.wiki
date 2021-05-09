@@ -26,21 +26,3 @@ Using [nvim_lspconfig](https://github.com/neovim/nvim-lspconfig) and the builtin
 ```
 
 Commands such as `:lua vim.lsp.buf.code_action()`, `:lua vim.lsp.buf.hover()`, or `:lua vim.lsp.buf.references()` then use Uivonim GUI elements rather than neovim floats or quickfix lists.
-
-## Screenshots
-
-### Signature Help
-
-![signature help](https://github.com/smolck/uivonim/blob/master/screenshots/signature_help.png)
-
-### Code actions
-
-![code actions](https://github.com/smolck/uivonim/blob/master/screenshots/code_action.png)
-
-### Hover
-
-![hover](https://github.com/smolck/uivonim/blob/master/screenshots/hover.png)
-
-### References
-
-![references](https://github.com/smolck/uivonim/blob/master/screenshots/references.png)
